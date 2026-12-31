@@ -176,6 +176,18 @@ MAKING FIRMWARE DEVELOPMENT
     </td>
   </tr>
 
+  <tr>
+    <td>
+      <a href="https://github.com/libhal/libhal-bootstrap/">libhal-bootstrap</a>
+    </td>
+    <td>
+      <a href="https://github.com/libhal/libhal-bootstrap/actions/workflows/deploy.yml"><img src="https://github.com/libhal/libhal-bootstrap/actions/workflows/deploy.yml/badge.svg" /></a>
+    </td>
+    <td>
+      <a href="https://github.com/libhal/libhal-bootstrap/releases"><img src="https://img.shields.io/github/v/release/libhal/libhal-bootstrap" /></a>
+    </td>
+  </tr>
+
 </table>
 
 <!-- When libhal 5.0.0 is released, move this section above libhal 4. -->
@@ -361,13 +373,13 @@ change.
   </tr>
   <tr>
     <td>
-      <a href="https://github.com/libhal/libhal-exceptions/">libhal-exceptions</a>
+      <a href="https://github.com/libhal/libexcept/">libexcept</a>
     </td>
     <td>
-      <a href="https://github.com/libhal/libhal-exceptions/actions/workflows/ci.yml"><img src="https://github.com/libhal/libhal-exceptions/actions/workflows/ci.yml/badge.svg" /></a>
+      <a href="https://github.com/libhal/libexcept/actions/workflows/ci.yml"><img src="https://github.com/libhal/libexcept/actions/workflows/ci.yml/badge.svg" /></a>
     </td>
     <td>
-      <a href="https://github.com/libhal/libhal-exceptions/releases"><img src="https://img.shields.io/github/v/release/libhal/libhal-exceptions" /></a>
+      <a href="https://github.com/libhal/libexcept/releases"><img src="https://img.shields.io/github/v/release/libhal/libexcept" /></a>
     </td>
   </tr>
   <tr>
@@ -379,17 +391,6 @@ change.
     </td>
     <td>
       <a href="https://github.com/libhal/libhal-cmake-util/releases"><img src="https://img.shields.io/github/v/release/libhal/libhal-cmake-util" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/libhal/libhal-bootstrap/">libhal-bootstrap</a>
-    </td>
-    <td>
-      <a href="https://github.com/libhal/libhal-bootstrap/actions/workflows/deploy.yml"><img src="https://github.com/libhal/libhal-bootstrap/actions/workflows/deploy.yml/badge.svg" /></a>
-    </td>
-    <td>
-      <a href="https://github.com/libhal/libhal-bootstrap/releases"><img src="https://img.shields.io/github/v/release/libhal/libhal-bootstrap" /></a>
     </td>
   </tr>
 </table>
